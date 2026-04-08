@@ -5,12 +5,7 @@ colorFrom: blue
 colorTo: green
 sdk: docker
 pinned: false
-tags:
-  - openenv
-  - code-review
-  - security
-license: m
-
+---
 # Code Review OpenEnv
 
 An OpenEnv-compliant environment that simulates real-world code review.
