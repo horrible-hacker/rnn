@@ -1,0 +1,21 @@
+name: code-review-env
+version: "1.0.0"
+description: >
+  An OpenEnv environment that simulates real-world code review.
+  An AI agent reads code snippets and detects bugs, style issues,
+  and security vulnerabilities — scored by deterministic graders.
+
+author: nrjfmfr
+license: MIT
+language: python
+
+tasks:
+  - id: task1_easy
+    difficulty: easy
+    description: "Detect obvious bugs in a short Python function"
+
+  - id: task2_medium
+    difficulty: medium
+    description: "Audit a function for bugs, style issues and bad practices"
+
+  - id:
